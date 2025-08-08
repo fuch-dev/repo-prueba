@@ -1,0 +1,88 @@
+{
+    "about": {
+        "header": "Nosotros",
+        "subheader": "Lo que nos rige",
+        "firstParagraph": "En nuestras clínicas veterinarias, nos enfocamos en reclutar al mejor talento para garantizar un servicio excelente. Toda nuestra estructura y estrategia están diseñadas en torno a este principio, con el fin de crear un entorno acogedor y satisfactorio tanto para las mascotas como para nuestros veterinarios.",
+        "secondParagraph": "Imagina dejar a tu perro o gato en manos de profesionales, sabiendo que cuentan con las herramientas y el entorno adecuados para brindarles la mejor atención. En Vetalia, nos esforzamos por mantener a nuestros veterinarios felices, lo que se traduce en mascotas felices y clientes satisfechos.",
+        "button": "Agenda tu cita"
+    },
+    "appointment": {
+        "header": "Agenda tu cita",
+        "subheader": "Completa el formulario y nos pondremos en contacto para confirmar tu espacio.",
+        "firstNamePlaceholder": "Nombre (s)",
+        "paternalLastNamePlaceholder": "Apellido Paterno",
+        "maternalLastNamePlaceholder": "Apellido Materno",
+        "petNamePlaceholder": "Nombre de tu compañero",
+        "emailPlaceholder": "Correo Electrónico",
+        "confirmEmailPlaceholder": "Confirma Correo Electrónico",
+        "textDanger": "Los correos electrónicos no coinciden.",
+        "descriptionPlaceholder": "Descripción de la cita",
+        "submitButton": "Agendar Cita"
+    },
+    "footer": {
+        "firstTitle": "Patitas",
+        "description": "Cuidando a los que más quieres. Ofrecemos atención integral y compasiva para tus mascotas.",
+        "secondTitle": "Navegación",
+        "firstSubTitle": "Inicio",
+        "secondSubTitle": "Servicios",
+        "thirdSubTitle": "Nosotros",
+        "fourthSubTitle": "Sucursal",
+        "thirdTitle": "Contacto",
+        "address": "Cda. Lago Peypus, CDMX",
+        "phone": "+52 55 1234 5678",
+        "email": "contacto@patitas.com.mx",
+        "fourthTitle": "Síguenos"
+    },
+    "hero": {
+        "header": "El cuidado que a tu compañero le ancanta.",
+        "firstParagraph": "Somos la experiencia veterinaria número uno por la cual vuelven.",
+        "button": "Agenda tu cita"
+    },
+    "navbar": {
+        "home": "Patitas",
+        "links": {
+            "home": "Inicio",
+            "services": "Servicios",
+            "about": "Nosotros",
+            "location": "Sucursal",
+            "button": "Agenda tu cita"
+        }
+    },
+    "office": {
+        "header": "Sucursal",
+        "subheader": "Esperamos tu visita",
+        "firstParagraph": "Anímate a consentir a tu compañero, acude a nuestra sucursal y toma uno de nuestros servicios.",
+        "address": "Cerrada Lago Peypus, Ciudad de México, CDMX, México."
+    },
+    "services": {
+        "header": "Sucursal",
+        "subheader": "Somos más que una veterinaria",
+        "firstParagraph": "Reimaginamos el acceso a la experiencia veterinaria ofreciendo una amplia gama de servicios pensados en ti y tus mascotas, gracias a los cuales, maximizamos su calidad de vida previniendo y asegurando su bienestar, mientras los cuidamos y consentimos en cada momento.",
+        "cards": [
+            {
+                "title": "Bienestar",
+                "description": "Vacunas, checkups, spa y limpieza dental para mascotas saludables."
+            },
+            {
+                "title": "Urgencias",
+                "description": "Atención 24/7 y hospitalización para esos momentos críticos."
+            },
+            {
+                "title": "Cirugía",
+                "description": "Desde esterilizaciones hasta intervenciones de tejidos y huesos."
+            },
+            {
+                "title": "Diagnóstico",
+                "description": "Rayos X, ultrasonidos y análisis de laboratorio para cuidado integral."
+            },
+            {
+                "title": "Especialidades",
+                "description": "Ortopedia, Cardiología, Oftalmología, Oncología y más."
+            },
+            {
+                "title": "Otros Servicios",
+                "description": "Certificados de viaje, acupuntura, etología y salud: medicinas, comida y alimento de prescripción."
+            }
+        ]
+    }
+}

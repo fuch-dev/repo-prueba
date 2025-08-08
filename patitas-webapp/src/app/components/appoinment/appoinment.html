@@ -1,0 +1,56 @@
+<section id="appointments" class="py-5">
+  <div class="container">
+    <div class="row mb-5">
+      <div class="col-lg-12 mx-auto">
+        <h2 class="display-6 fw-semibold mb-4"> {{ appointment.header }} </h2>
+        <p class="text-muted"> {{ appointment.subheader }} </p>
+      </div>
+    </div>
+    <form [formGroup]="appointmentForm" (ngSubmit)="openConfirmationModal()">
+      <div class="row">
+        <div class="col-md-6 mb-3">
+          <input type="text" id="firstName" class="form-control" formControlName="firstName" [placeholder]="appointment.firstNamePlaceholder" aria-label="Nombre (s)">
+        </div>
+        <div class="col-md-6 mb-3">
+          <input type="text" id="paternalLastName" class="form-control" formControlName="paternalLastName" [placeholder]="appointment.paternalLastNamePlaceholder" aria-label="Apellido Paterno">
+        </div>
+        <div class="col-md-6 mb-3">
+          <input type="text" id="maternalLastName" class="form-control" formControlName="maternalLastName" [placeholder]="appointment.maternalLastNamePlaceholder" aria-label="Apellido Materno">
+        </div>
+        <div class="col-md-6 mb-3">
+          <input type="text" id="petName" class="form-control" formControlName="petName" [placeholder]="appointment.petNamePlaceholder" aria-label="Nombre de tu compañero">
+        </div>
+        <div class="col-md-6 mb-3">
+          <input type="email" id="email" class="form-control" formControlName="email" [placeholder]="appointment.emailPlaceholder" aria-label="Correo Electrónico">
+        </div>
+        <div class="col-md-6 mb-3">
+          <input type="email" id="confirmEmail" class="form-control" formControlName="confirmEmail" [placeholder]="appointment.confirmEmailPlaceholder" aria-label="Correo Electrónico">
+        </div>
+        @if (appointmentForm.errors?.['fieldsMismatch'] && appointmentForm.get('confirmEmail')?.touched) {
+            <div class="text-danger small mt-1">
+              {{ appointment.textDanger }}
+            </div>
+        }
+        <div class="col-md-6 mb-3">
+          <input type="date" id="date" class="form-control" formControlName="date">
+        </div>
+        <div class="col-md-6 mb-3">
+          <input type="time" id="time" class="form-control" formControlName="time">
+        </div>
+        <div class="col-12 mb-3">
+          <textarea id="description" class="form-control" rows="4" formControlName="description" [placeholder]="appointment.descriptionPlaceholder" aria-label="Descripción"></textarea>
+        </div>
+        <div class="col-12 text-center mt-4">
+          <button type="submit" class="btn btn-dark rounded-pill px-5 py-2" [disabled]="appointmentForm.invalid" (click)="openConfirmationModal()"> {{ appointment.submitButton }} </button>
+        </div>
+
+      </div>
+    </form>
+  </div>
+</section>
+
+<app-confirmation-modal 
+  #confirmationModal 
+  [appointmentData]="appointmentForm.value"
+  (confirmed)="onSubmit()">
+</app-confirmation-modal>

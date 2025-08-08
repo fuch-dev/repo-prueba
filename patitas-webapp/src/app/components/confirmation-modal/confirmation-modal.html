@@ -1,0 +1,26 @@
+<div class="modal fade" id="confirmationModal" tabindex="-1" aria-labelledby="confirmationModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="confirmationModalLabel">Confirmar Datos de la Cita</h1>
+        <button type="button" class="btn-close" (click)="close()" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        @if (appointmentData) {
+          <p>Por favor, revisa que la información sea correcta antes de agendar.</p>
+          <ul class="list-group list-group-flush">
+            <li class="list-group-item"><strong>Mascota:</strong> {{ appointmentData.petName }}</li>
+            <li class="list-group-item"><strong>Dueño:</strong> {{ appointmentData.firstName }} {{ appointmentData.paternalLastName }}</li>
+            <li class="list-group-item"><strong>Fecha:</strong> {{ appointmentData.date | date:'fullDate' }}</li>
+            <li class="list-group-item"><strong>Hora:</strong> {{ appointmentData.time }}</li>
+            <li class="list-group-item"><strong>Motivo:</strong> {{ appointmentData.description }}</li>
+          </ul>
+        }
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" (click)="close()">Modificar</button>
+        <button type="button" class="btn btn-primary" (click)="onConfirm()">Confirmar Cita</button>
+      </div>
+    </div>
+  </div>
+</div>

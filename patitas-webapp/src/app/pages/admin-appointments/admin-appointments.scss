@@ -1,0 +1,13 @@
+:host {
+  display: block;
+  min-height: 100vh;
+  display: flex;
+
+  align-items: flex-start;
+  padding-top: 120px; 
+
+  @media (min-width: 992px) {
+    align-items: center;
+    padding-top: 0;
+  }
+}

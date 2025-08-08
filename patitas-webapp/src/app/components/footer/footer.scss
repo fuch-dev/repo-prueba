@@ -1,0 +1,26 @@
+.footer-links a {
+  color: rgba(255, 255, 255, 0.7);
+  text-decoration: none;
+  transition: all 0.2s ease-in-out;
+
+  &:hover {
+    color: white;
+    padding-left: 5px;
+  }
+}
+
+.footer-divider {
+  border-color: rgba(255, 255, 255, 0.1) !important;
+}
+.social-icon {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 1.5rem;
+  margin-right: 1rem;
+  text-decoration: none;
+  transition: all 0.2s ease-in-out;
+
+  &:hover {
+    color: white;
+    transform: translateY(-2px);
+  }
+}

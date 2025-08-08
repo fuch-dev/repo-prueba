@@ -1,0 +1,65 @@
+.slider-wrapper {
+  position: relative;
+}
+
+.card-scroll-container {
+  display: flex;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 1rem;
+  gap: 1.5rem;
+
+  &::-webkit-scrollbar { display: none; }
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.service-card {
+  flex: 0 0 auto;
+  scroll-snap-align: start;
+  border: 0;
+  aspect-ratio: 1 / 1;
+  border-radius: 2rem;
+  
+  .card-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  width: 97%;
+
+  @media (min-width: 768px) {
+    width: calc((100% - 3rem) / 2);
+  }
+
+  @media (min-width: 992px) {
+    width: calc((100% - 3rem) / 3);
+  }
+}
+
+.slider-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  border-radius: 50%;
+  background-color: white;
+  border: 1px solid #ddd;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+  transition: all 0.2s ease-in-out;
+
+  &:hover {
+    background-color: #f8f9fa;
+    transform: translateY(-50%) scale(1.1);
+  }
+}
+
+.prev-btn { left: -22px; }
+.next-btn { right: -22px; }

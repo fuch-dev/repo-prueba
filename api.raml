@@ -1,0 +1,84 @@
+#%RAML 1.0
+title: Patitas Veterinaria API
+version: v1
+baseUri: http://localhost:8080
+
+types:
+  AppointmentRequest:
+    type: object
+    properties:
+      firstName: string
+      paternalLastName: string
+      maternalLastName?: string
+      petName: string
+      email: string
+      date: string
+      time: string
+      description: string
+      
+  AppointmentFull:
+    type: AppointmentRequest
+    properties:
+      id: integer
+      attended: boolean
+
+  AppointmentSummary:
+    type: object
+    properties:
+      id: integer
+      petName: string
+      date: string
+      time: string
+
+/api/appointments:
+  description: Gestiona la colección de citas agendadas.
+  
+  get:
+    description: Devuelve una lista resumida de todas las citas NO atendidas.
+    responses:
+      200:
+        body:
+          application/json:
+            type: AppointmentSummary[]
+            example: |
+              [
+                { "id": 1, "petName": "Luna", "date": "2025-08-15", "time": "09:00" },
+                { "id": 2, "petName": "Rocky", "date": "2025-08-15", "time": "11:30" }
+              ]
+
+  post:
+    description: Agenda una nueva cita.
+    body:
+      application/json:
+        type: AppointmentRequest
+    responses:
+      201:
+        body:
+          application/json:
+            type: AppointmentFull
+  
+  /{id}:
+    uriParameters:
+      id:
+        type: integer
+        
+    get:
+      description: Devuelve la información completa de una cita específica.
+      responses:
+        200:
+          body:
+            application/json:
+              type: AppointmentFull
+        404:
+          description: "La cita con el ID especificado no fue encontrada."
+          
+    /attend:
+      patch:
+        description: Marca una cita específica como atendida (attended = true).
+        responses:
+          200:
+            body:
+              application/json:
+                type: AppointmentFull
+          404:
+            description: "La cita con el ID especificado no fue encontrada."
